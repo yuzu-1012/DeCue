@@ -1,0 +1,9 @@
+*.pth
+__pycache__
+*.log
+.vscode
+cam.py
+draw.py
+jsons
+cam
+cam_results
